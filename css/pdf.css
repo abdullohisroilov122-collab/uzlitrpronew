@@ -992,3 +992,13 @@ h1, h2, h3 { letter-spacing: -0.02em; }
 @media (max-width: 560px) {
   .prod-slider .product-card { width: 72%; }
 }
+
+/* Hero headline: the exclamation mark takes the colour of the old square accent */
+.h1-line2 { gap: 0; }
+.h1-excl {
+  background: linear-gradient(135deg, #2ec5ff, #1f8bff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 12px rgba(46, 197, 255, 0.55));
+}
