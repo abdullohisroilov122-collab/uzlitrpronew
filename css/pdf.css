@@ -950,3 +950,19 @@ h1, h2, h3 { letter-spacing: -0.02em; }
   .pl-pill { padding: 8px 22px; font-size: 1rem; }
   .pl-title::before, .pl-title::after { max-width: 40px; }
 }
+
+/* ==========================================================================
+   New logo (WF mark + UZLITRPRO wordmark)
+   ========================================================================== */
+.site-header .nav { padding: 9px 28px; }
+.brand-logo { height: 66px; filter: drop-shadow(0 2px 4px rgba(13, 45, 120, 0.15)); }
+.site-header .brand-logo { animation: none; }
+/* light sweep over the new logo: thinner and softer so colours stay true */
+.site-header .brand::after { opacity: 0.55; background-image: linear-gradient(105deg, transparent 45%, rgba(255, 255, 255, 0.9) 50%, transparent 55%); }
+.brand-on-dark { padding: 12px 18px; border-radius: 16px; }
+.brand-on-dark .brand-logo { height: 76px; filter: none; }
+@media (max-width: 600px) {
+  .brand-logo { height: 46px; }
+  .site-header .nav { padding: 7px 16px; }
+  .brand-on-dark .brand-logo { height: 64px; }
+}
